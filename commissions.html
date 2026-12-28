@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commissions | Cold Nose Fine Art</title>
+<meta name="description" content="Commission a pet portrait: sizes and prices.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a class="brand" href="index.html">Cold Nose Fine Art</a><nav><a href="index.html">Home</a><a href="gallery.html">Gallery</a><a href="commissions.html" aria-current=page>Commissions</a></nav></header>
+<div class="paper"></div>
+<main>
+<section class="soft"><h2>Commissions</h2><div class="pair">
+<div class="note">Each portrait is hand-drawn from your photos using professional-grade, lightfast colored pencils on acid-free paper, so its colors are made to resist fading over time. I can also refine details or combine several photos into one piece, creating a portrait that truly captures your subject.</div>
+<button class="frame zoom"><img src="images/commission-dog.jpg" alt="Black and white portrait of a dog tilting its head" loading="lazy"></button><button class="frame zoom"><img src="images/yosie.jpg" alt="Colored pencil portrait of Yosie, a yellow lab" loading="lazy"></button></div>
+<div class="prices"><div class="price"><h3>Colored Pencil Price List</h3><table><tr><th>Size</th><th>One subject</th><th>Two subjects</th><th>Three subjects</th></tr><tr><td>5" x 7"</td><td>$140</td><td>–</td><td>–</td></tr><tr><td>8" x 10"</td><td>$200</td><td>–</td><td>–</td></tr><tr><td>11" x 14"</td><td>$285</td><td>$355</td><td>–</td></tr><tr><td>12" x 16"</td><td>$340</td><td>$400</td><td>$480</td></tr><tr><td>16" x 20"</td><td>$425</td><td>$490</td><td>$560</td></tr></table></div><div class="price"><h3>Black and White Price List</h3><table><tr><th>Size</th><th>One subject</th><th>Two subjects</th><th>Three subjects</th></tr><tr><td>5" x 7"</td><td>$105</td><td>–</td><td>–</td></tr><tr><td>8" x 10"</td><td>$150</td><td>–</td><td>–</td></tr><tr><td>11" x 14"</td><td>$225</td><td>$260</td><td>–</td></tr><tr><td>12" x 16"</td><td>$260</td><td>$300</td><td>$375</td></tr><tr><td>16" x 20"</td><td>$325</td><td>$390</td><td>$450</td></tr></table></div></div></section>
+<section class="tan"><h2>Request Your Portrait</h2>
+<form name="commission" method="POST" data-netlify="true" enctype="multipart/form-data" action="thanks.html">
+<input type="hidden" name="form-name" value="commission">
+<label>Style<select name="style" id="style"><option value="color">Colored pencil</option><option value="bw">Black and white</option></select></label>
+<label>Size<select name="size" id="size"><option>5×7</option><option>8×10</option><option>11×14</option><option>12×16</option><option>16×20</option></select></label>
+<label>Number of subjects<select name="subjects" id="subjects"><option>1</option><option>2</option><option>3</option></select></label>
+<p id="estimate" aria-live="polite"></p>
+<label>Full Name<input name="name" required></label>
+<label>Email Address<input type="email" name="email" required></label>
+<label>Photo of your pet (under 8 MB)<input type="file" name="photo" accept="image/*"></label>
+<label>Tell me about your pet<textarea name="message" rows="5"></textarea></label>
+<button class="btn" id="send">Send request</button></form></section>
+<script>window.PRICES={"color": [[140], [200], [285, 355], [340, 400, 480], [425, 490, 560]], "bw": [[105], [150], [225, 260], [260, 300, 375], [325, 390, 450]]}</script></main>
+<footer><h2>Stay Connected</h2>
+<p><a href="mailto:coldnosefineart@gmail.com">coldnosefineart@gmail.com</a> · <a href="https://www.instagram.com/coldnose_fineart/">Instagram</a> · <a href="https://www.linkedin.com/in/olivialaneallen/">LinkedIn</a></p></footer>
+<script src="script.js"></script></body></html>

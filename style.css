@@ -1,0 +1,25 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Raleway,sans-serif;color:#47443e;background:#fff;line-height:1.6;font-variant-numeric:lining-nums}
+header{display:flex;flex-wrap:wrap;gap:8px 40px;align-items:center;padding:18px 22px;background:#efefef;border-bottom:1px solid #8c7458;box-shadow:0 1px 3px #0003}
+a{color:inherit} header a{text-decoration:none} .brand{font-size:1.1rem} nav{display:flex;gap:28px;font-size:.9rem} nav [aria-current]{border-bottom:2px solid #777064}
+.paper{height:64px;margin:0 22px;border-inline:3px double #6d6f60;background:#faf2e8} body:before{content:none}
+main{background:#fff} section{padding:36px max(16px,calc((100% - 900px)/2))}
+.tan{background:#dad2c3}.soft{background:#e6ded3}
+h1,h2,h3{font-weight:400;text-transform:uppercase;line-height:1.2} h2,h3,.center{text-align:center}
+.about{display:grid;grid-template-columns:383px 1fr;gap:40px;align-items:center}.about img{width:100%}.about p{font-size:.9rem}
+hr{max-width:935px;border:0;border-top:1px solid #47443e;margin:12px auto}
+.btn{display:inline-block;margin:6px;padding:10px 44px;background:#47443e;color:#fff;border:0;font:inherit;text-decoration:none;box-shadow:2px 2px 5px #0006;cursor:pointer}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:42px;max-width:750px;margin:0 auto 24px;align-items:center}
+.frame{padding:6px;background:#fff;border:1px solid #ddd;box-shadow:0 2px 6px #0004;cursor:zoom-in} .frame img{display:block;width:100%}
+.note{background:#777064;border:6px solid #47443e;color:#fff;text-align:center;padding:36px 22px}
+.prices{display:grid;gap:28px}.price{background:#dad2c3;border-left:3px double #6d6f60;padding:8px 14px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;text-align:center}th{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;font-weight:500}th,td{padding:10px 4px;border-bottom:1px solid #b5aa9a}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.grid .frame{padding:0;border:0}.grid img{aspect-ratio:1;object-fit:cover}
+[hidden]{display:none!important}
+.filters{text-align:center;margin-bottom:18px}.filters button{font:inherit;padding:6px 16px;border:1px solid #47443e;background:none;color:inherit;cursor:pointer}.filters .on{background:#47443e;color:#fff}
+.fur{height:220px;background:url(images/fur-banner.jpg) center/cover}
+form{max-width:520px;margin:auto}label{display:block;margin-bottom:12px}input,select,textarea{display:block;width:100%;font:inherit;padding:8px;border:1px solid #9d9485;background:#fff}
+#estimate{font-size:1.2rem;text-align:center}
+footer{text-align:center;padding:24px 16px;background:#efefef}
+dialog{border:0;padding:8px;max-width:94vw;background:#fff}dialog img{display:block;max-width:90vw;max-height:85vh;min-width:min(500px,90vw);object-fit:contain}dialog::backdrop{background:#000c}
+@media(max-width:700px){.about,.pair{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}th,td{font-size:.72rem;letter-spacing:0}.price{padding:4px}}
